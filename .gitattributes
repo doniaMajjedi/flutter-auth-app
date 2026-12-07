@@ -1,0 +1,8 @@
+# Generated platform scaffolding should not count toward language stats.
+# Without this, GitHub reports this Flutter project as C++.
+authentication/windows/** linguist-vendored
+authentication/linux/** linguist-vendored
+authentication/macos/** linguist-vendored
+authentication/ios/** linguist-vendored
+authentication/android/** linguist-vendored
+authentication/web/** linguist-vendored
